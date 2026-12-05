@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openclaw.dev/schema/gateway-config.json",
+  "comment": "الگو پیکربندی Gateway برای OpenClaw-Cloud. مقادیر placeholder را با تنظیمات واقعی جایگزین کنید. هیچ-secret یا API Key واقعی داخل این فایل نیست.",
+  "gateway": {
+    "bind": "${OPENCLAW_GATEWAY_BIND:-lan}",
+    "port": 18789,
+    "auth": {
+      "token": "${OPENCLAW_GATEWAY_TOKEN:-}"
+    },
+    "disableBonjour": ${OPENCLAW_DISABLE_BONJOUR:-true}
+  },
+  "state": {
+    "dir": "/home/node/.openclaw",
+    "configPath": "/home/node/.openclaw/openclaw.json",
+    "workspaceDir": "/home/node/.openclaw/workspace"
+  },
+  "security": {
+    "noNewPrivileges": true,
+    "capDrop": ["NET_RAW", "NET_ADMIN"]
+  },
+  "telemetry": {
+    "otlpEndpoint": "${OTEL_EXPORTER_OTLP_ENDPOINT:-}",
+    "serviceName": "${OTEL_SERVICE_NAME:-opencclaw-gateway}"
+  },
+  "timezone": "${OPENCLAW_TZ:-UTC}"
+}
