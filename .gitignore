@@ -1,0 +1,41 @@
+# OpenClaw-Cloud — فایل‌های نادیده گرفته‌شده توسط Git
+
+# متغیرهای محیطی (حاوی رمز و توکن - هرگز commit نشود)
+.env
+.env.*
+!.env.example
+
+# حجم‌های Docker و 상태로 موقت
+.docker/
+.crabbox
+**/.crabbox
+.tmp
+**/.tmp
+*.log
+tmp/
+**/tmp/
+
+# آelektronik macOS
+.DS_Store
+
+# فایل‌های ساخت و استخراج
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+.pnpm-store/
+**/.pnpm-store/
+.cache/
+**/.cache/
+.coverage/
+**/.coverage/
+
+# فایل‌های پیکربندی تولید شده در زمان اجرا
+openclaw.json
+*.secret
+*.key
+*.pem
+
+# فایل‌های موقت سیستم‌عامل ابری
+cloud-init.lof
+deployment-state.json
