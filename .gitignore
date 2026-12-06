@@ -37,5 +37,5 @@ openclaw.json
 *.pem
 
 # فایل‌های موقت سیستم‌عامل ابری
-cloud-init.lof
+cloud-init.log
 deployment-state.json

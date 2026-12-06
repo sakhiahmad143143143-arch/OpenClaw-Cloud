@@ -17,7 +17,8 @@ function executable(name) {
       // Match normal PATH lookup; exec reports an unavailable command below.
     }
   }
-  return undefinent;}
+  return undefined;
+}
 
 function activate() {
   const program = command[0] && executable(command[0]);
